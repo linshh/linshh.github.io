@@ -1,0 +1,380 @@
+{
+  "papers": [
+    {
+      "title": "Identifying key convection-sensitive oceanic regions to weaken the ENSO spring predictability barrier",
+      "authors": "Mei, Z.#, S. Lin#, K. Fang*, W. Tang, F. Zhou, F. Liu, S. Zhao, H. Wu, J. Li, Z. Zhao, T. Ou, X. Xie, and D. Chen",
+      "year": 2026,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "details": "123, e2512725123",
+      "doi": "10.1073/pnas.2512725123",
+      "roles": [
+        "cofirst"
+      ]
+    },
+    {
+      "title": "Alternating connectivity with temporal delays between the Pacific, Atlantic, and Indian Oceans",
+      "authors": "Cai, F., S. Yang, S. Lin*, and T. Zhang",
+      "year": 2026,
+      "journal": "Ocean-Land-Atmosphere Research",
+      "details": "5, 0142",
+      "doi": "10.34133/olar.0142",
+      "roles": [
+        "corresponding"
+      ]
+    },
+    {
+      "title": "When steppe decline meets smallpox: the collapse of the last nomadic empire",
+      "authors": "Tang, W., K. Fang, Z. Mei, J. Li, S. Lin, F. Zhou and F. Chen",
+      "year": 2026,
+      "journal": "Chinese Science Bulletin",
+      "details": "Advance online publication",
+      "doi": "10.1360/CSB-2026-1177",
+      "roles": []
+    },
+    {
+      "title": "Steppe productivity decline contributed to smallpox outbreak and the collapse of the last nomadic empire in the 1750s",
+      "authors": "Tang, W., K. Fang, H. Linderholm, E. Boucher, Z. Mei, J. Li, S. Lin, F. Zhou, J.-J. Camarero, H. Seppa and F. Chen",
+      "year": 2026,
+      "journal": "Science Advances",
+      "details": "69, 2927–2935",
+      "doi": "10.1126/sciadv.aee4285",
+      "roles": []
+    },
+    {
+      "title": "Global multidecadal SST modes and their synchronized influence on temperature variability",
+      "authors": "Fang, K., X. Xie, S. Lin, H. Wu, J. Liu, J. Li, C. Azorin-Molina, T. Ou, W. Tang, and D. Chen",
+      "year": 2026,
+      "journal": "Advances in Climate Change Research",
+      "details": "17, 943-953",
+      "doi": "10.1016/j.accre.2026.05.020",
+      "roles": []
+    },
+    {
+      "title": "Prolonged drought and associated social unrest on the Tibetan Plateau played a role in the emergence and spread of the Third Plague Pandemic",
+      "authors": "Tang, W., K. Fang, F. Zhou, U. Büntgen, D. Chen, Z. Wu, H. Seppa, S. Lin, J. Li, B. Buckley, J.-J. Camarero and F. Chen",
+      "year": 2026,
+      "journal": "Communications Earth & Environment",
+      "details": "7, 536",
+      "doi": "10.1038/s43247-026-03526-8",
+      "roles": []
+    },
+    {
+      "title": "Multi-year La Niña dampens the Southern Oscillation during subsequent El Niño through tropical Pacific-rooted dynamics",
+      "authors": "Fan, H., S. Lin, L. Zhang, K. Deng, H. Luo, S. Yang, and C. Wang",
+      "year": 2026,
+      "journal": "The Innovation Geoscience",
+      "details": "4, 100224",
+      "doi": "10.59717/j.xinn-geo.2026.100224",
+      "roles": []
+    },
+    {
+      "title": "Expansion of global monsoon margins under weakened monsoon intensity",
+      "authors": "Fang, K., Z. Mei, S. Lin, Z. Zhao, H. Wu, J. Liu, J. Li, C. Azorin-Molina, H. Tang and D. Chen",
+      "year": 2026,
+      "journal": "Fundamental Research",
+      "details": "in press",
+      "doi": "",
+      "roles": [],
+      "year_punctuation": "."
+    },
+    {
+      "title": "Distinct effects of early positive Indian Ocean dipole events on seasonal rainfall by modulating the western North Pacific anomalous anticyclone",
+      "authors": "Wu, S., L. Dong*, F. Song, S. Yang, S. Lin, X. Hu, L. Wu, L. Zhang, Y. Xia, and W. Lin",
+      "year": 2026,
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "details": "131, e2025JD043851",
+      "doi": "10.1029/2025JD043851",
+      "roles": []
+    },
+    {
+      "title": "A 350-year tree-ring oxygen isotope-based reconstruction of diurnal temperature range in the Sichuan Basin",
+      "authors": "Zhang, Y., K. Fan*, F. Zhou, and S. Lin",
+      "year": 2026,
+      "journal": "Journal of Forestry Research",
+      "details": "37, 103",
+      "doi": "10.1007/s11676-026-02040-z",
+      "roles": []
+    },
+    {
+      "title": "Multidecadal modulation of multi-year El Niño events over the past millennium",
+      "authors": "Lin, S., K. Fang*, H. Wu, H. Fan, F. Zhou, K. Deng, J. Li, H.-W. Linderholm, and S. Yang",
+      "year": 2025,
+      "journal": "SCIENCE CHINA-Earth Sciences",
+      "details": "68, 2827–2838",
+      "doi": "10.1007/s11430-025-1628-9",
+      "roles": [
+        "first"
+      ]
+    },
+    {
+      "title": "Intensified dominance of El Niño-like convection relevant for global atmospheric circulation variations",
+      "authors": "Cai, F., S. Lin*, D. Gerten, S. Yang*, X. Jiang, Z. Su, and J. Kurths",
+      "year": 2025,
+      "journal": "npj Climate and Atmospheric Science",
+      "details": "8",
+      "doi": "10.1038/s41612-025-01140-7",
+      "roles": [
+        "corresponding"
+      ]
+    },
+    {
+      "title": "Deciphering the intermodel spread in projections of the impacts of Indian summer monsoon on ENSO under global warming",
+      "authors": "Lin, S., S. Yang*, B. Dong, K. Deng, and K. Fang",
+      "year": 2025,
+      "journal": "Journal of Geophysical Research-Atmospheres",
+      "details": "130, e2024JD042803",
+      "doi": "10.1029/2024JD042803",
+      "roles": [
+        "first"
+      ]
+    },
+    {
+      "title": "Interdecadal winter temperature variability driven by the eastern China sea mode: A global perspective",
+      "authors": "Fang, K., H. Wu, S. Lin, J. Cheng, J. Liu, D. Chen, J. Li, A.-M., Cesar, Z. Zhao, F. Stordal, S. Hao, N. Davi, T. Ou, H. Xing and F. Chen",
+      "year": 2025,
+      "journal": "SCIENCE CHINA Earth Sciences",
+      "details": "69, 2927–2935",
+      "doi": "10.1007/s11430-025-1981-4",
+      "roles": []
+    },
+    {
+      "title": "Enhanced tropical cyclone precipitation variability is linked to Pacific decadal oscillation since the 1940s",
+      "authors": "Wang, C., K. Fang*, F. Zhou, J. Gao, S. Rossi, J. Liu, Z. Dong, C. Azorin-Molina, S. Lin, J.-J. Camarero, P. Wu, H. Wu, H.-W. Linderholm, Z. Mei, and J. Altman",
+      "year": 2025,
+      "journal": "Communications Earth & Environment",
+      "details": "6, 1043",
+      "doi": "10.1038/s43247-025-03129-9",
+      "roles": []
+    },
+    {
+      "title": "Precursorship between the Indian Ocean dipole and the following year ENSO in the CMIP6 simulations",
+      "authors": "Zhong, Y., W. Lin, D. Yuan, T. Zhang*, S. Yang, S. Lin, W. Yu, and H. Fan",
+      "year": 2025,
+      "journal": "Climate Dynamics",
+      "details": "64, 8",
+      "doi": "10.1007/s00382-025-07921-3",
+      "roles": []
+    },
+    {
+      "title": "Connection of spring Middle East climate variability to western Pacific convection in climate models: Bias evaluation and future projection",
+      "authors": "Xia, M., S. Yang*, S. Lin, H. Fan, W. Wei, L. Xu, and K. Deng",
+      "year": 2025,
+      "journal": "Climate Dynamics",
+      "details": "63, 442",
+      "doi": "10.1007/s00382-025-07946-8",
+      "roles": []
+    },
+    {
+      "title": "Impacts of North Atlantic tripole SSTAs mode and its three individual components on ENSO",
+      "authors": "Yu, W., D. Wang*, K. Deng*, Y. Liu, D. Chen, S. Lin, and Y. Peng",
+      "year": 2025,
+      "journal": "npj Climate and Atmospheric Science",
+      "details": "8, 373",
+      "doi": "10.1038/s41612-025-01249-9",
+      "roles": []
+    },
+    {
+      "title": "Role of the spring sea surface temperature over Southeastern Indian Ocean in bridging the Indian Ocean dipole and subsequent ENSO",
+      "authors": "Zhong, Y., W. Lin, T. Zhang*, D. Yuan, S. Yang, S. Lin, and W. Yu",
+      "year": 2025,
+      "journal": "Journal of Climate",
+      "details": "38, 1305–1317",
+      "doi": "10.1175/JCLI-D-24-0263.1",
+      "roles": []
+    },
+    {
+      "title": "A novel index for depicting ENSO transition with application in ENSO-East Asian summer monsoon relationship",
+      "authors": "Chen, J., S. Yang, X. Fang, S. Lin*, J. S. Carrasquilla, F. Cai, W. Chen, and J. Wu",
+      "year": 2024,
+      "journal": "Environmental Research Letters",
+      "details": "19, 124066",
+      "doi": "10.1088/1748-9326/ad9290",
+      "roles": [
+        "corresponding"
+      ]
+    },
+    {
+      "title": "Diverse impacts of the Indian summer monsoon on ENSO among CMIP6 models and its possible causes",
+      "authors": "Lin, S., B. Dong, S. Yang*, and T. Zhang",
+      "year": 2024,
+      "journal": "Environmental Research Letters",
+      "details": "19, 084052",
+      "doi": "10.1088/1748-9326/ad6618",
+      "roles": [
+        "first"
+      ]
+    },
+    {
+      "title": "Enhanced impacts of ENSO on the Southeast Asian summer monsoon under global warming and associated mechanisms",
+      "authors": "Lin, S., B. Dong, and S. Yang*",
+      "year": 2024,
+      "journal": "Geophysical Research Letters",
+      "details": "51, e2023GL106437",
+      "doi": "10.1029/2023GL106437",
+      "roles": [
+        "first"
+      ]
+    },
+    {
+      "title": "Causes of diverse impacts of ENSO on the Southeast Asian summer monsoon among CMIP6 models",
+      "authors": "Lin, S., B. Dong, S. Yang*, S. He, and Y. Hu",
+      "year": 2024,
+      "journal": "Journal of Climate",
+      "details": "37, 419–438",
+      "doi": "10.1175/JCLI-D-23-0303.1",
+      "roles": [
+        "first"
+      ]
+    },
+    {
+      "title": "Pronounced spatial disparity of projected heatwave changes linked to heat domes and land-atmosphere coupling",
+      "authors": "Cai, F., C. Liu, D. Gerten, S. Yang, T. Zhang*, S. Lin, and J. Kurths",
+      "year": 2024,
+      "journal": "npj Climate and Atmospheric Science",
+      "details": "7, 225",
+      "doi": "10.1038/s41612-024-00779-y",
+      "roles": []
+    },
+    {
+      "title": "CMIP6 models underestimate ENSO teleconnections in the Southern Hemisphere",
+      "authors": "Fang, Y., J. Screen, X. Hu, S. Lin, N. Williams, and S. Yang*",
+      "year": 2024,
+      "journal": "Geophysical Research Letters",
+      "details": "51, e2024GL110738",
+      "doi": "10.1029/2024GL110738",
+      "roles": []
+    },
+    {
+      "title": "Remote forcing for a circulation pattern favorable to surface melt over the Ross ice shelf",
+      "authors": "Fang, Y., S. Yang*, X. Hu, S. Lin, J. Screen, and S. Chen",
+      "year": 2024,
+      "journal": "Journal of Climate",
+      "details": "37, 4689–4702",
+      "doi": "10.1175/JCLI-D-23-0120.1",
+      "roles": []
+    },
+    {
+      "title": "Anthropogenic influences on extremely persistent seasonal precipitation in southern China during May–June 2022",
+      "authors": "Sheng, B., B. Dong, H. Wang, M. Zhang, S. Lin, S. Peng, C. L. Fraser, and Q. Li*",
+      "year": 2024,
+      "journal": "Bulletin of American Meteorological Society",
+      "details": "105, 425-431",
+      "doi": "10.1175/BAMS-D-23-0137.1",
+      "roles": []
+    },
+    {
+      "title": "Boosting effect of strong western pole of the Indian Ocean dipole on the decay of El Niño events",
+      "authors": "Wu, J., H. Fan, S. Lin, W. Zhong, S. He, N. Keenlyside, and S. Yang*",
+      "year": 2024,
+      "journal": "npj Climate and Atmospheric Science",
+      "details": "7",
+      "doi": "10.1038/s41612-023-00554-5",
+      "roles": []
+    },
+    {
+      "title": "Intensified western Pacific convection increases the probability of hot extreme events in the Middle East during the boreal spring",
+      "authors": "Xia, M., S. Yang, W. Wei, H. Fan, S. Lin, and K. Deng*",
+      "year": 2024,
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "details": "129, e2024JD042048",
+      "doi": "10.1029/2024JD042048",
+      "roles": []
+    },
+    {
+      "title": "Unprecedented cross-equatorial southerly wind anomalies during the 2020-2023 triple-dip La Nina: Impacts and mechanisms",
+      "authors": "Zhang, S., H. Fan*, X. Hu, and S. Lin",
+      "year": 2024,
+      "journal": "Atmospheric Research",
+      "details": "304",
+      "doi": "10.1016/j.atmosres.2024.107412",
+      "roles": []
+    },
+    {
+      "title": "Atmospheric-oceanic processes over the Pacific involved in the effect of Indian summer monsoon on ENSO",
+      "authors": "Lin, S., S. Yang*, S. He, H. Fan, J. Chen, W. Dong, J. Wu, and Y. Guan",
+      "year": 2023,
+      "journal": "Journal of Climate",
+      "details": "36, 6021–6043",
+      "doi": "10.1175/JCLI-D-22-0822.1",
+      "roles": [
+        "first"
+      ]
+    },
+    {
+      "title": "Revisiting the impacts of tropical Pacific SST anomalies on the Pacific meridional mode during the decay of strong eastern Pacific El Niño events",
+      "authors": "Fan, H., S. Yang, C. Wang*, and S. Lin",
+      "year": 2023,
+      "journal": "Journal of Climate",
+      "details": "8, 4987–5002",
+      "doi": "10.1175/JCLI-D-22-0342.1",
+      "roles": []
+    },
+    {
+      "title": "Anthropogenic influence on 2022 Extreme January–February Precipitation in Southern China",
+      "authors": "Hu, Y.*, B. Dong, J. Xie, H. Tan, B. Zhou, S. Lin, J. He and L. Zhao",
+      "year": 2023,
+      "journal": "Bulletin of American Meteorological Society",
+      "details": "104, 1935–1940",
+      "doi": "10.1175/BAMS-D-23-0136.1",
+      "roles": []
+    },
+    {
+      "title": "Thermal impact of the southern Tibetan Plateau on the Southeast Asian summer monsoon and modulation by the tropical Atlantic SST",
+      "authors": "Lu, M., S. Yang*, C. Zhu, J. Wang, S. Lin, B. Liu, and H. Fan",
+      "year": 2023,
+      "journal": "Journal of Climate",
+      "details": "36, 1319–1330",
+      "doi": "10.1175/JCLI-D-22-0493.1",
+      "roles": []
+    },
+    {
+      "title": "Attribution of the seasonality of atmospheric heating changes over the western tropical Pacific with a focus on the spring season",
+      "authors": "Lin, S., S. Yang*, S. He, Z. Li, J. Chen, W. Dong, and J. Wu",
+      "year": 2022,
+      "journal": "Climate Dynamics",
+      "details": "58, 2575–2592",
+      "doi": "10.1007/s00382-021-06020-3",
+      "roles": [
+        "first"
+      ]
+    },
+    {
+      "title": "Influence of convective heating over the Maritime Continent on the West Antarctic climate",
+      "authors": "Chen, J., X. Hu, S. Yang*, S. Lin, and Z. Li",
+      "year": 2022,
+      "journal": "Geophysical Research Letters",
+      "details": "49, e2021GL097322",
+      "doi": "10.1029/2021GL097322",
+      "roles": []
+    },
+    {
+      "title": "Long-term change in low-cloud cover in Southeast China during cold seasons",
+      "authors": "Chen, Z., M. Wang*, H. Zhang, S. Lin, Z. Guo, Y. Jiang, and C. Zhou",
+      "year": 2022,
+      "journal": "Atmospheric and Oceanic Science Letters",
+      "details": "15, 100222",
+      "doi": "10.1016/j.aosl.2022.100222",
+      "roles": []
+    },
+    {
+      "title": "Deficiency of CMIP5 models in simulating changes of Pacific Walker circulation in recent three decades: the role of Sea Surface Temperature",
+      "authors": "Lin, S., Y. Guan*, and B. Zhang",
+      "year": 2019,
+      "journal": "Journal of Tropical Oceanography",
+      "details": "38(5), 52–67",
+      "doi": "10.11978/2019002",
+      "roles": [
+        "first"
+      ]
+    },
+    {
+      "title": "Long-term variations of the PM 2.5 concentration identified by MODIS in the tropical rain forest, Southeast Asia",
+      "authors": "Ma, Y., J. Xin*, W. Zhang, Z. Liu, Y. Ma, L. Kong, Y. Wang, Y. Deng, S. Lin, and Z. He",
+      "year": 2019,
+      "journal": "Atmospheric Research",
+      "details": "219, 140–152",
+      "doi": "10.1016/j.atmosres.2018.12.024",
+      "roles": []
+    }
+  ]
+}

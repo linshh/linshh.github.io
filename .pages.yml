@@ -1,0 +1,70 @@
+content:
+  - name: home
+    label: 首页简介
+    type: file
+    path: home-content.json
+    operations: false
+    fields:
+      - name: bio
+        label: About Me
+        type: rich-text
+        required: true
+        options:
+          format: html
+          media: false
+          switcher: false
+  - name: publications
+    label: 论文列表
+    type: file
+    path: publications-content.json
+    operations: false
+    fields:
+      - name: papers
+        label: 论文
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{year} · {title}'
+        fields:
+          - name: title
+            label: 论文题目
+            type: string
+            required: true
+          - name: authors
+            label: 作者
+            description: '保留引文中的作者顺序和 * / # 标记。'
+            type: text
+            required: true
+          - name: year
+            label: 发表年份
+            type: number
+            required: true
+            options:
+              min: 1000
+              max: 9999
+          - name: journal
+            label: 期刊名称
+            type: string
+            required: true
+          - name: details
+            label: 卷期、页码或文章编号
+            type: string
+          - name: doi
+            label: DOI 或 DOI 链接
+            type: string
+            pattern:
+              regex: '^(https://doi\.org/)?10\.\d{4,9}/[^\s]+$'
+              message: '请输入 DOI（如 10.1029/2023GL106437）或 https://doi.org/ 链接。'
+          - name: roles
+            label: 作者身份
+            type: select
+            options:
+              multiple: true
+              values:
+                - { value: first, label: 第一作者 }
+                - { value: cofirst, label: 共同第一作者 }
+                - { value: corresponding, label: 通讯作者（含共同） }
+          - name: year_punctuation
+            type: string
+            hidden: true
