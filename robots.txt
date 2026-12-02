@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://linshh.github.io/sitemap.xml
