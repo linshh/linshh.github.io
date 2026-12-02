@@ -40,6 +40,7 @@ section article:first-of-type { margin-top: .8rem; }
 .cv-education p { margin-top: .2rem; }
 .content .editorial-appointment { margin: .75rem 0 1rem; }
 .academic-service-details { padding-inline-start: 40px; }
+.academic-service-details :is(.service-label, h3) { font-size: 1.04rem; font-weight: 700; color: #102a49; }
 .papers { padding-left: 1.7rem; }
 .content section:has(> .papers) > h2 { border-bottom: 1px solid #dbe3eb; padding-bottom: .45rem; }
 .papers li { padding: .55rem .25rem; font-size: 16px; }
