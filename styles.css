@@ -1,5 +1,5 @@
 * { box-sizing: border-box; }
-:root { color: #223144; background: #fff; font: 17px/1.65 system-ui, sans-serif; }
+:root { color: #223144; background: #f7f8fa; font: 17px/1.65 system-ui, sans-serif; }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; }
 a { color: #174f87; text-underline-offset: .19em; }
@@ -12,14 +12,13 @@ nav a { text-decoration: none; padding-block: .3rem; }
 nav a:hover, nav a[aria-current] { text-decoration: underline; }
 header { border-bottom: 1px solid #dbe3eb; }
 .page, .profile-layout { padding-top: clamp(2rem, 5vw, 4rem); }
-.profile-layout { display: grid; grid-template-columns: minmax(220px, 260px) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); }
+.profile-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 405px); gap: clamp(2rem, 6vw, 5rem); }
 .profile-layout .content { padding-top: 0; }
+.profile-layout h1 { margin-bottom: 1.8rem; }
 .profile { padding-bottom: 1.5rem; }
-.portrait { display: block; width: min(100%, 210px); height: auto; margin-bottom: 1.25rem; border-radius: 8px; }
-.profile h1 { font-size: clamp(2rem, 3.6vw, 2.9rem); }
+.portrait { display: block; width: min(100%, 405px); height: auto; margin-bottom: 1.25rem; border-radius: 8px; }
 .profile p { margin-top: .75rem; font-size: .95rem; }
-.profile-links { display: flex; gap: 1rem; margin-top: 1rem; }
-.topics { padding-left: 1.2rem; }
+.profile-links { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-top: 1rem; }
 h1, h2, h3, p { margin: 0; }
 h1 { font: 600 clamp(2.25rem, 5vw, 3.5rem)/1.12 Georgia, serif; color: #102a49; }
 .subtitle { margin-top: .6rem; color: #44617f; }
@@ -30,18 +29,32 @@ h2 { font: 600 1.65rem/1.25 Georgia, serif; color: #102a49; }
 h3 { line-height: 1.35; font-size: 1.04rem; color: #102a49; }
 article { border-top: 1px solid #dbe3eb; padding: 1rem 0; }
 section article:first-of-type { margin-top: .8rem; }
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 2rem; }
+.research-paper { display: grid; grid-template-columns: minmax(235px, 285px) minmax(0, 1fr); gap: clamp(1.25rem, 4vw, 2.5rem); align-items: center; padding-block: 1.5rem; }
+.paper-visual { min-width: 0; }
+.paper-meta, .paper-citation { color: #44617f; font-size: .85rem; }
+.research-paper .paper-meta { margin: 0 0 .4rem; }
+.research-paper h2 { font-size: 1.45rem; }
+.research-paper h2 a { color: inherit; text-decoration: none; }
+.research-paper h2 a:hover { text-decoration: underline; }
+.cv-education article { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .5rem 1rem; padding-block: .7rem; border-top: 0; }
+.cv-education p { margin-top: .2rem; }
+.content .editorial-appointment { margin: .75rem 0 1rem; }
+.academic-service-details { padding-inline-start: 40px; }
 .papers { padding-left: 1.7rem; }
-.papers li { padding: .7rem .25rem; border-bottom: 1px solid #dbe3eb; }
+.content section:has(> .papers) > h2 { border-bottom: 1px solid #dbe3eb; padding-bottom: .45rem; }
+.papers li { padding: .55rem .25rem; font-size: 16px; }
+.short-cv .content { font-size: 16px; }
 .doi { overflow-wrap: anywhere; }
 .note { color: #44617f; margin-bottom: 1.25rem; }
-footer { background: #f3f6fa; color: #44617f; padding: 1rem 0; font-size: .85rem; }
-.skip { position: absolute; left: 1rem; top: -5rem; background: #fff; padding: .5rem; }
+footer { background: #e8edf1; color: #44617f; padding: 1rem 0; font-size: .85rem; }
+.skip { position: absolute; left: 1rem; top: -5rem; background: #f7f8fa; padding: .5rem; }
 .skip:focus { top: .5rem; }
 @media (max-width: 720px) {
   .wrap { width: calc(100% - 2rem); }
   .bar { align-items: flex-start; flex-direction: column; gap: .35rem; }
-  .grid, .profile-layout { grid-template-columns: 1fr; }
+  .research-paper, .profile-layout { grid-template-columns: 1fr; }
+  .cv-education article { grid-template-columns: 1fr; }
+  .paper-visual:empty { display: none; }
   .profile-layout { gap: 1.5rem; }
-  .profile { border-bottom: 1px solid #dbe3eb; }
+  .profile-layout .content { padding-bottom: 0; }
 }
