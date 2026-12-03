@@ -6,7 +6,7 @@ import shutil
 from collections import defaultdict
 from html import escape
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent
 PUBLIC_FILES = ('index.html', 'publications.html', 'contact.html', 'research.html',
@@ -49,6 +49,58 @@ def render(filename, fields):
     return page.encode('utf-8')
 
 
+def research_study(study):
+    url = study['url'].strip()
+    parsed = urlsplit(url)
+    if parsed.scheme not in ('http', 'https') or not parsed.hostname or re.search(r'\s', url):
+        raise ValueError(f'Invalid research link: {url}')
+    href = escape(url)
+    title = escape(study['title'], quote=False)
+    journal = escape(study['journal'], quote=False)
+    description = escape(study['description'], quote=False)
+    citation_text = escape(study['citation'], quote=False)
+    return '\r\n'.join((
+        '<article class="research-paper">',
+        '<div class="paper-visual" aria-hidden="true"></div>',
+        '<div>',
+        f'<p class="paper-meta">{journal} · {int(study["year"])}</p>',
+        f'<h2><a href="{href}">{title}</a></h2>',
+        f'<p>{description}</p>',
+        f'<p class="paper-citation">{citation_text}</p>',
+        f'<p><a href="{href}">Read more about this study →</a></p>',
+        '</div>',
+        '</article>',
+    ))
+
+
+def render_cv(cv):
+    def education_entry(entry):
+        period = escape(entry['period'], quote=False)
+        institution = escape(entry['institution'], quote=False)
+        degree = escape(entry['degree'], quote=False)
+        return f'<article><strong>{period}</strong><div><h3>{institution}</h3><p>{degree}</p></div></article>'
+
+    def editorial_entry(entry):
+        role = escape(entry['role'], quote=False)
+        journal = escape(entry['journal'], quote=False)
+        period = escape(entry['period'], quote=False)
+        return (
+            '<p class="editorial-appointment">'
+            f'<strong class="service-label">{role}</strong> · <em>{journal}</em> ({period})</p>'
+        )
+
+    fields = {
+        name: ''.join(f'<li>{escape(item, quote=False)}</li>' for item in cv.get(name) or [])
+        for name in ('appointments', 'awards', 'grants')
+    }
+    fields['education'] = ''.join(education_entry(entry) for entry in cv.get('education') or [])
+    fields['editorial_roles'] = ''.join(editorial_entry(entry) for entry in cv.get('editorial_roles') or [])
+    fields['review_journals'] = ''.join(
+        f'<li><em>{escape(journal, quote=False)}</em></li>' for journal in cv.get('review_journals') or []
+    )
+    return render('contact.html', fields)
+
+
 def build(output):
     bio = read_json('home-content.json')['bio']
     papers = read_json('publications-content.json')['papers']
@@ -68,6 +120,12 @@ def build(output):
             'lead_count': f'<u>{lead_count}</u>',
             'papers': ''.join(sections),
         }),
+        'research.html': render('research.html', {
+            'studies': ''.join(
+                research_study(study) for study in read_json('research-content.json').get('studies') or []
+            ),
+        }),
+        'contact.html': render_cv(read_json('cv-content.json')),
     }
     output.mkdir(parents=True, exist_ok=True)
     for filename in PUBLIC_FILES:

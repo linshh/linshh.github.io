@@ -68,3 +68,67 @@ content:
           - name: year_punctuation
             type: string
             hidden: true
+  - name: research
+    label: 研究（Research）
+    type: file
+    path: research-content.json
+    operations: false
+    fields:
+      - name: studies
+        label: 研究条目
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{year} · {title}'
+        fields:
+          - { name: title, label: 显示标题, type: string, required: true }
+          - { name: journal, label: 期刊, type: string, required: true }
+          - name: year
+            label: 年份
+            type: number
+            required: true
+            options:
+              min: 1000
+              max: 9999
+          - { name: description, label: 研究简介, type: text, required: true }
+          - { name: citation, label: 引文, type: text, required: true }
+          - name: url
+            label: 论文链接
+            type: string
+            required: true
+            pattern:
+              regex: '^https?://[^\s/]+[^\s]*$'
+              message: 请输入以 https:// 或 http:// 开头的完整链接。
+  - name: short_cv
+    label: 简历（Short CV）
+    type: file
+    path: cv-content.json
+    operations: false
+    fields:
+      - name: education
+        label: 教育经历（Education）
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{period} · {institution}'
+        fields:
+          - { name: period, label: 时间, type: string, required: true }
+          - { name: institution, label: 院校及国家, type: string, required: true }
+          - { name: degree, label: 学位或访学身份, type: string, required: true }
+      - { name: appointments, label: 任职经历（Work Experiences）, type: string, list: true }
+      - { name: awards, label: 荣誉与奖励（Honors and Awards）, type: string, list: true }
+      - { name: grants, label: 主持项目（Research Grants）, type: string, list: true }
+      - name: editorial_roles
+        label: 编辑任职（Editorial Appointments）
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{journal} · {role}'
+        fields:
+          - { name: role, label: 编辑职务, type: string, required: true }
+          - { name: journal, label: 期刊, type: string, required: true }
+          - { name: period, label: 任职时间, type: string, required: true }
+      - { name: review_journals, label: 审稿期刊（Peer Review）, type: string, list: true }

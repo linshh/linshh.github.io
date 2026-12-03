@@ -1,0 +1,28 @@
+{
+  "studies": [
+    {
+      "title": "Oceanic convection and the ENSO spring predictability barrier",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": 2026,
+      "description": "Which ocean regions are most sensitive to changes in atmospheric convection, and how can they help improve ENSO predictability across boreal spring?",
+      "citation": "Z. Mei and S. Lin (co-first authors) et al. (2026). Identifying key convection-sensitive oceanic regions to weaken the ENSO spring predictability barrier.",
+      "url": "https://doi.org/10.1073/pnas.2512725123"
+    },
+    {
+      "title": "How the Indian summer monsoon influences ENSO",
+      "journal": "Journal of Climate",
+      "year": 2023,
+      "description": "This study examines the atmospheric and oceanic processes over the Pacific through which the Indian summer monsoon influences ENSO.",
+      "citation": "S. Lin et al. (2023). Atmospheric-oceanic processes over the Pacific involved in the effect of Indian summer monsoon on ENSO.",
+      "url": "https://doi.org/10.1175/JCLI-D-22-0822.1"
+    },
+    {
+      "title": "ENSO influence on the Southeast Asian monsoon",
+      "journal": "Geophysical Research Letters",
+      "year": 2024,
+      "description": "This study examines the strengthening influence of ENSO on the Southeast Asian summer monsoon under global warming and the mechanisms behind it.",
+      "citation": "S. Lin et al. (2024). Enhanced impacts of ENSO on the Southeast Asian summer monsoon under global warming and associated mechanisms.",
+      "url": "https://doi.org/10.1029/2023GL106437"
+    }
+  ]
+}
