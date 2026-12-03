@@ -73,9 +73,8 @@
       "year": 2026,
       "journal": "Fundamental Research",
       "details": "in press",
-      "doi": "",
-      "roles": [],
-      "year_punctuation": "."
+      "year_punctuation": ".",
+      "roles": []
     },
     {
       "title": "Distinct effects of early positive Indian Ocean dipole events on seasonal rainfall by modulating the western North Pacific anomalous anticyclone",
@@ -374,6 +373,14 @@
       "journal": "Atmospheric Research",
       "details": "219, 140–152",
       "doi": "10.1016/j.atmosres.2018.12.024",
+      "roles": []
+    },
+    {
+      "title": "When steppe decline meets smallpox: the collapse of the last nomadic empire",
+      "authors": "Tang, W., K. Fang*, Z. Mei, J. Li, S. Lin, F. Zhou and F. Chen",
+      "year": 2026,
+      "journal": "Chinese Science Bulletin",
+      "doi": "10.1360/CSB-2026-1177",
       "roles": []
     }
   ]
