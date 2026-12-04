@@ -112,11 +112,12 @@ content:
         list:
           collapsible:
             collapsed: true
-            summary: '{period} · {institution}'
+            summary: '{period} · {degree}, {field_of_study}, {institution}'
         fields:
           - { name: period, label: 时间, type: string, required: true }
-          - { name: institution, label: 院校及国家, type: string, required: true }
           - { name: degree, label: 学位或访学身份, type: string, required: true }
+          - { name: field_of_study, label: 专业, type: string, required: true }
+          - { name: institution, label: 院校及国家, type: string, required: true }
       - { name: appointments, label: 任职经历（Work Experiences）, type: string, list: true }
       - { name: awards, label: 荣誉与奖励（Honors and Awards）, type: string, list: true }
       - { name: grants, label: 主持项目（Research Grants）, type: string, list: true }

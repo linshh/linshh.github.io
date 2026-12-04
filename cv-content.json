@@ -2,23 +2,27 @@
   "education": [
     {
       "period": "2019–2024",
-      "institution": "Sun Yat-sen University, China",
-      "degree": "PhD in Meteorology"
+      "degree": "PhD",
+      "field_of_study": "Meteorology",
+      "institution": "Sun Yat-sen University, China"
     },
     {
       "period": "2022–2023",
-      "institution": "University of Reading, UK",
-      "degree": "Visiting PhD Student in Meteorology"
+      "degree": "Visiting PhD Student",
+      "field_of_study": "Meteorology",
+      "institution": "University of Reading, UK"
     },
     {
       "period": "2016–2019",
-      "institution": "South China Sea Institute of Oceanology, Chinese Academy of Sciences, China",
-      "degree": "MSc in Physical Oceanography"
+      "degree": "MSc",
+      "field_of_study": "Physical Oceanography",
+      "institution": "South China Sea Institute of Oceanology, Chinese Academy of Sciences, China"
     },
     {
       "period": "2012–2016",
-      "institution": "Lanzhou University, China",
-      "degree": "BSc in Atmospheric Science"
+      "degree": "BSc",
+      "field_of_study": "Atmospheric Science",
+      "institution": "Lanzhou University, China"
     }
   ],
   "appointments": [
