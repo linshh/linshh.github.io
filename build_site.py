@@ -59,9 +59,18 @@ def research_study(study):
     journal = escape(study['journal'], quote=False)
     description = escape(study['description'], quote=False)
     citation_text = escape(study['citation'], quote=False)
+    image = (study.get('image') or '').strip()
+    visual = '<div class="paper-visual" aria-hidden="true"></div>'
+    if image:
+        image_src = quote(image, safe='/%')
+        image_alt = escape((study.get('image_alt') or '').strip() or study['title'])
+        visual = (
+            f'<div class="paper-visual"><a href="{image_src}">'
+            f'<img src="{image_src}" alt="{image_alt}" decoding="async"></a></div>'
+        )
     return '\r\n'.join((
         '<article class="research-paper">',
-        '<div class="paper-visual" aria-hidden="true"></div>',
+        visual,
         '<div>',
         f'<p class="paper-meta">{journal} · {int(study["year"])}</p>',
         f'<h2><a href="{href}">{title}</a></h2>',
@@ -138,6 +147,9 @@ def build(output):
             shutil.copyfile(ROOT / filename, output / filename)
     for verification in ROOT.glob('google*.html'):
         shutil.copyfile(verification, output / verification.name)
+    research_images = ROOT / 'research-images'
+    if research_images.is_dir():
+        shutil.copytree(research_images, output / research_images.name, dirs_exist_ok=True)
 
 
 if __name__ == '__main__':

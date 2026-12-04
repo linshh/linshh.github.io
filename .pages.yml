@@ -1,3 +1,10 @@
+media:
+  - name: research_images
+    label: 研究配图
+    input: research-images
+    output: /research-images
+    extensions: [jpg, jpeg, png, webp, gif, avif]
+    rename: safe
 content:
   - name: home
     label: 首页简介
@@ -92,6 +99,12 @@ content:
               min: 1000
               max: 9999
           - { name: description, label: 研究简介, type: text, required: true }
+          - name: image
+            label: 研究配图
+            type: image
+            options:
+              media: research_images
+          - { name: image_alt, label: 图片替代文字, type: string }
           - { name: citation, label: 引文, type: text, required: true }
           - name: url
             label: 论文链接

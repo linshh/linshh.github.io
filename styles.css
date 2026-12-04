@@ -31,6 +31,7 @@ article { border-top: 1px solid #dbe3eb; padding: 1rem 0; }
 section article:first-of-type { margin-top: .8rem; }
 .research-paper { display: grid; grid-template-columns: minmax(235px, 285px) minmax(0, 1fr); gap: clamp(1.25rem, 4vw, 2.5rem); align-items: center; padding-block: 1.5rem; }
 .paper-visual { min-width: 0; }
+.paper-visual img { display: block; width: 100%; height: auto; }
 .paper-meta, .paper-citation { color: #44617f; font-size: .85rem; }
 .research-paper .paper-meta { margin: 0 0 .4rem; }
 .research-paper h2 { font-size: 1.45rem; }
