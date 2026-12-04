@@ -76,9 +76,12 @@ def research_study(study):
 def render_cv(cv):
     def education_entry(entry):
         period = escape(entry['period'], quote=False)
-        details = (entry['degree'], entry.get('field_of_study'), entry['institution'])
-        heading = ', '.join(escape(value.strip(), quote=False) for value in details if value and value.strip())
-        return f'<article><strong>{period}</strong><h3>{heading}</h3></article>'
+        degree = escape(entry['degree'].strip(), quote=False)
+        subject = escape((entry.get('field_of_study') or '').strip(), quote=False)
+        institution = escape(entry['institution'].strip(), quote=False)
+        qualification = ', '.join(filter(None, (degree, subject)))
+        heading = f'<strong>{qualification}</strong>, {institution}' if qualification else institution
+        return f'<article><span>{period}</span><h3>{heading}</h3></article>'
 
     def editorial_entry(entry):
         role = escape(entry['role'], quote=False)
