@@ -3,6 +3,8 @@ name: Publish academic homepage
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '23 1 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -16,7 +18,16 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
-      - run: python3 build_site.py _site
+      - name: Build site and update homepage views
+        env:
+          CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_ANALYTICS_TOKEN" ]; then
+            python3 build_site.py _site
+          else
+            views=$(python3 homepage_views.py)
+            python3 build_site.py _site --homepage-views "$views"
+          fi
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

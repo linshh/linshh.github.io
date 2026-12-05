@@ -113,7 +113,7 @@ def render_cv(cv):
     return render('contact.html', fields)
 
 
-def build(output):
+def build(output, homepage_views=None):
     bio = read_json('home-content.json')['bio']
     papers = read_json('publications-content.json')['papers']
     groups = defaultdict(list)
@@ -125,8 +125,15 @@ def build(output):
     for year, entries in sorted(groups.items(), reverse=True):
         sections.append(f'<section><h2>{year}</h2><ul class="papers">{"".join(entries)}</ul></section>')
     lead_count = sum(bool(paper.get('roles')) for paper in papers)
+    views_footer = ''
+    if homepage_views is not None:
+        views_footer = (
+            '<footer><div class="wrap">'
+            f'<small>Homepage views (last 30 days): {homepage_views:,}</small>'
+            '</div></footer>'
+        )
     pages = {
-        'index.html': render('index.html', {'bio': bio}),
+        'index.html': render('index.html', {'bio': bio, 'homepage_views': views_footer}),
         'publications.html': render('publications.html', {
             'paper_count': f'<u>{len(papers)}</u>',
             'lead_count': f'<u>{lead_count}</u>',
@@ -155,4 +162,8 @@ def build(output):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path, help='Directory for the generated site')
-    build(parser.parse_args().output)
+    parser.add_argument('--homepage-views', type=int, help='Homepage page views over the last 30 days')
+    args = parser.parse_args()
+    if args.homepage_views is not None and args.homepage_views < 0:
+        parser.error('--homepage-views must be nonnegative')
+    build(args.output, args.homepage_views)
