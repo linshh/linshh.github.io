@@ -129,7 +129,7 @@ def build(output, homepage_views=None):
     if homepage_views is not None:
         views_footer = (
             '<footer><div class="wrap">'
-            f'<small>Homepage views (last 30 days): {homepage_views:,}</small>'
+            f'<small>Total homepage views: {homepage_views:,}</small>'
             '</div></footer>'
         )
     pages = {
@@ -162,7 +162,7 @@ def build(output, homepage_views=None):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path, help='Directory for the generated site')
-    parser.add_argument('--homepage-views', type=int, help='Homepage page views over the last 30 days')
+    parser.add_argument('--homepage-views', type=int, help='Total homepage page views')
     args = parser.parse_args()
     if args.homepage_views is not None and args.homepage_views < 0:
         parser.error('--homepage-views must be nonnegative')

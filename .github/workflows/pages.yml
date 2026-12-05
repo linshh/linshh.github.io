@@ -25,8 +25,10 @@ jobs:
           if [ -z "$CLOUDFLARE_ANALYTICS_TOKEN" ]; then
             python3 build_site.py _site
           else
-            views=$(python3 homepage_views.py)
+            view_state="$RUNNER_TEMP/homepage-view-count.json"
+            views=$(python3 homepage_views.py "$view_state")
             python3 build_site.py _site --homepage-views "$views"
+            cp "$view_state" _site/homepage-view-count.json
           fi
       - uses: actions/upload-pages-artifact@v4
         with:
