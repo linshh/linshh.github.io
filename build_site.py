@@ -113,17 +113,23 @@ def render_cv(cv):
     return render('contact.html', fields)
 
 
+def publication_order(paper):
+    published = (paper.get('publication_date') or '').strip()
+    return (not published, published)
+
+
 def build(output, homepage_views=None):
     bio = read_json('home-content.json')['bio']
     papers = read_json('publications-content.json')['papers']
     groups = defaultdict(list)
     for paper in papers:
         year = int(paper['year'])
-        groups[year].append(citation(paper))
+        groups[year].append(paper)
 
     sections = []
     for year, entries in sorted(groups.items(), reverse=True):
-        sections.append(f'<section><h2>{year}</h2><ul class="papers">{"".join(entries)}</ul></section>')
+        items = ''.join(citation(paper) for paper in sorted(entries, key=publication_order, reverse=True))
+        sections.append(f'<section><h2>{year}</h2><ul class="papers">{items}</ul></section>')
     lead_count = sum(bool(paper.get('roles')) for paper in papers)
     views_footer = ''
     if homepage_views is not None:

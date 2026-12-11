@@ -50,6 +50,13 @@ content:
             options:
               min: 1000
               max: 9999
+          - name: publication_date
+            label: 发表日期
+            type: string
+            description: '填写期刊公布的日期，已正式在线发表也可填写。只有月份时填 YYYY-MM，仍为 in press 或未公布日期时留空。'
+            pattern:
+              regex: '^$|^[0-9]{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?$'
+              message: '请填写 YYYY-MM-DD 或 YYYY-MM。'
           - name: journal
             label: 期刊名称
             type: string
